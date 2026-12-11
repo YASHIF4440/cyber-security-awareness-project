@@ -1,0 +1,116 @@
+# CYBERSECURITY FUNDAMENTALS
+## Ethical Hacking Internship Project
+
+### 1. Introduction
+
+Cybersecurity is the practice of protecting computers, networks, applications, and personal information from digital attacks. Ethical hacking means testing computer systems with permission to identify security weaknesses and help fix them. It is important because people and organizations store valuable information online.
+
+### 2. Types of Hackers
+
+There are three main types of hackers:
+
+**White Hat Hackers:**
+White hat hackers are ethical hackers who work with permission to find security problems. They help organizations protect their systems.
+
+**Black Hat Hackers:**
+Black hat hackers access systems without permission to steal information, damage systems, or perform illegal activities.
+
+**Grey Hat Hackers:**
+Grey hat hackers may discover security weaknesses without permission, but they generally do not intend to cause harm. Their actions can still be unauthorized and illegal.
+
+Ethical hacking is legal only when the tester has written permission and follows an agreed scope.
+
+### 3. CIA Triad
+
+The CIA Triad is an important model in cybersecurity. It has three main principles.
+
+**Confidentiality:**
+Confidentiality means keeping information private and allowing only authorized people to access it. Example: Using a password to protect a personal email account.
+
+**Integrity:**
+Integrity means keeping information accurate and preventing unauthorized changes. Example: A student should not allow others to change their examination marks.
+
+**Availability:**
+Availability means making sure information and services are available when needed. Example: A college website should be accessible to students when they check examination results.
+
+### 4. Malware, Phishing and Ransomware
+
+**Malware:**
+Malware is harmful software designed to damage computers, steal information, or access systems without permission. It can spread through infected downloads, unsafe websites, and email attachments.
+
+Prevention:
+- Install trusted antivirus software.
+- Avoid unknown downloads.
+- Keep software updated.
+
+**Phishing:**
+Phishing is a cyberattack in which criminals send fake emails, messages, or websites to trick people into sharing passwords or banking details.
+
+Prevention:
+- Do not click suspicious links.
+- Check the sender's email address.
+- Never share passwords or OTPs.
+
+**Ransomware:**
+Ransomware is a type of malware that locks or encrypts files and demands money to restore access. It can spread through malicious attachments and unsafe downloads.
+
+Prevention:
+- Keep regular backups.
+- Update operating systems.
+- Avoid suspicious attachments.
+- Use reliable security software.
+
+### 5. Case Study: WannaCry Ransomware Attack (2017)
+
+WannaCry was a major ransomware attack that affected computers in different countries in May 2017. It targeted computers running vulnerable versions of Microsoft Windows.
+
+The ransomware encrypted files and demanded payment to restore access. The attack affected organizations, businesses, and healthcare services.
+
+**Impact on the CIA Triad:**
+
+- Confidentiality: The attack created risks to sensitive information.
+- Integrity: Files became inaccessible and could not be used normally.
+- Availability: Users and organizations lost access to important files and computer systems.
+
+**How could it have been prevented?**
+
+- Installing security updates released by Microsoft.
+- Using updated antivirus software.
+- Keeping regular offline backups.
+- Avoiding suspicious email attachments.
+- Using secure network practices.
+
+This incident shows why regular updates and cybersecurity awareness are important.
+
+### 6. Five Practical Safety Tips for Students
+
+1. Use strong and unique passwords for every important account.
+2. Enable two-factor authentication wherever possible.
+3. Avoid clicking unknown links and downloading suspicious files.
+4. Keep mobile phones, computers, and applications updated.
+5. Never share passwords, OTPs, or personal information with strangers.
+
+### 7. Importance of Cybersecurity
+
+Cybersecurity protects personal information, financial details, educational records, and computer systems. Students should understand online risks and follow safe internet practices. Ethical hacking helps organizations identify weaknesses before criminals exploit them. Learning cybersecurity also encourages responsible use of technology.
+
+### 8. Conclusion
+
+Cybersecurity is important in our daily digital life. Understanding different hackers, the CIA Triad, malware, phishing, and ransomware helps us stay safe online. The WannaCry incident teaches us that outdated systems can create serious security risks. By using strong passwords, updating software, and avoiding suspicious links, we can improve our digital safety.
+
+### 9. References and Sources
+
+1. CISA - Cybersecurity Resources:
+https://www.cisa.gov/
+
+2. Microsoft Security:
+https://www.microsoft.com/en-us/security
+
+3. NIST Cybersecurity Framework:
+https://www.nist.gov/cyberframework
+
+4. UK National Cyber Security Centre:
+https://www.ncsc.gov.uk/
+
+5. Microsoft - WannaCry Security Update:
+https://learn.microsoft.com/en-us/security-updates/
